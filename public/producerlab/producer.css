@@ -1,0 +1,113 @@
+@font-face{font-family:ProducerMontserrat;src:url(/producerlab/400Regular.woff)}
+@font-face{font-family:ProducerMontserrat;src:url(/producerlab/700Bold.woff);font-weight:bold}
+@font-face{font-family:ProducerMontserrat;src:url(/producerlab/700Bold_Italic.woff);font-weight:bold;font-style:italic}
+.producerLab *{box-sizing:border-box}
+.producerLab{margin:0;background:#060606;color:white;font:16px/1.6 ProducerMontserrat,Arial,sans-serif;--y:#fbe600}
+.producerLab a{color:inherit;text-decoration:none}
+.producerLab a:hover, .producerLab summary:hover{color:var(--y)}
+.producerLab .wrap{width:88%;max-width:1260px;margin:auto}
+.producerLab header, .producerLab footer{background:black}
+.producerLab header .wrap, .producerLab footer .wrap, .producerLab nav, .producerLab .hero .wrap, .producerLab .facts .wrap, .producerLab .facts .wrap>div, .producerLab .label, .producerLab .price{display:flex;align-items:center}
+.producerLab header .wrap, .producerLab footer .wrap, .producerLab .facts .wrap, .producerLab .hero .wrap{justify-content:space-between}
+.producerLab header .wrap, .producerLab footer .wrap{height:88px;font-size:14px;font-weight:bold}
+.producerLab .logo{display:block;width:222px;overflow:hidden}
+.producerLab .logo img{display:block;width:108%;margin:-2% -4% 0}
+.producerLab nav{gap:3vw}
+.producerLab .small{border:1px solid var(--y);color:var(--y);padding:10px 22px;border-radius:5px}
+.producerLab .small:hover{background:var(--y);color:black}
+.producerLab .hero{background:linear-gradient(90deg,#030303f7,#050505da 33%,#06060640 70%,#0002),url(/producerlab/studio.webp) center/cover}
+.producerLab .hero .wrap{padding:clamp(62px,6vw,102px) 0}
+.producerLab .copy{width:58%}
+.producerLab .label{color:var(--y);font-size:14px;text-transform:uppercase;font-weight:bold;letter-spacing:.16em;gap:14px}
+.producerLab svg{width:25px;height:25px;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;fill:none;flex:none}
+.producerLab h1, .producerLab h2{font:bold italic min(7.35vw,105px)/.94 ProducerMontserrat;letter-spacing:-.063em;text-transform:uppercase;margin:26px 0;-webkit-text-stroke:.035em}
+.producerLab em{color:var(--y)}
+.producerLab p, .producerLab article, .producerLab li{color:#ccc}
+.producerLab p{margin:18px 0}
+.producerLab .copy>p:first-of-type{font-size:clamp(17px,1.35vw,20px);max-width:530px;color:#eee}
+.producerLab .price{gap:9px;color:white;margin:22px 0 18px;font-weight:bold}
+.producerLab .price b{font-size:36px;color:var(--y);letter-spacing:-.055em;line-height:1.2}
+.producerLab .price span{border-left:1px solid #888;padding-left:17px;margin-left:8px;font-size:14px;font-weight:400}
+.producerLab .cta{display:inline-flex;justify-content:center;align-items:center;gap:13px;padding:17px 26px;background:var(--y);color:black;font-weight:bold;border-radius:5px}
+.producerLab .cta:hover{background:white;color:black}
+.producerLab small{display:block;margin-top:11px;color:#bbb;font-size:14px}
+.producerLab .badge{width:30%;margin-right:5%;filter:drop-shadow(0 15px 16px #000c);transform:rotate(8deg)}
+.producerLab .badge div{aspect-ratio:48/49;background:url(/producerlab/insignia.webp) center/cover;clip-path:polygon(23% 0,76.9% 0,99.7% 22.7%,99.7% 77%,76.9% 99.9%,23% 99.9%,0 77%,0 22.5%)}
+.producerLab .facts, .producerLab .join{background:#111;border-block:1px solid #292929}
+.producerLab .facts .wrap{padding:34px 0}
+.producerLab .facts .wrap>div{gap:20px;color:#bbb;font-size:14px}
+.producerLab .facts .wrap>div+div{border-left:1px solid #383838;padding-left:6vw}
+.producerLab .facts svg{color:var(--y);width:34px;height:34px}
+.producerLab .facts strong{display:block;color:white;font-size:clamp(16px,1.42vw,21px)}
+.producerLab section.wrap{padding:90px 0}
+.producerLab h2{font-size:min(4.6vw,66px);margin:20px 0 28px}
+.producerLab .grid, .producerLab .split{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 4%;margin-top:52px}
+.producerLab article{border-top:1px solid #444;padding-top:22px}
+.producerLab h3{font-size:20px;line-height:1.3;color:white;margin:0 0 10px;letter-spacing:-.03em}
+.producerLab .split{grid-template-columns:43% 50%;gap:7%;margin:auto}
+.producerLab ol{padding:0;list-style:none;margin:0;counter-reset:steps}
+.producerLab li{position:relative;padding:0 0 26px 58px}
+.producerLab li:before{counter-increment:steps;content:"0" counter(steps);position:absolute;left:0;top:-5px;color:var(--y);font:bold italic 28px ProducerMontserrat}
+.producerLab details, .producerLab footer{border-top:1px solid #333}
+.producerLab summary{display:flex;justify-content:space-between;cursor:pointer;align-items:center;gap:10px;padding:20px 0;font-weight:bold}
+.producerLab summary::-webkit-details-marker{display:none}
+.producerLab summary:after{content:"+";color:var(--y);font-size:24px}
+.producerLab details[open] summary:after{content:"−"}
+.producerLab details p{margin:0 0 22px}
+@media(max-width:980px){.producerLab nav{display:none}
+.producerLab .facts .wrap>div+div{padding-left:2vw}
+.producerLab .facts .wrap>div{gap:10px}
+.producerLab .grid{grid-template-columns:1fr 1fr}
+.producerLab .badge{width:33%;margin-right:2%}
+.producerLab .price span{max-width:175px}
+.producerLab .copy{width:60%}
+}
+@media(max-width:760px){.producerLab header .wrap, .producerLab footer .wrap{height:70px;font-size:13px}
+.producerLab .logo{width:45%;max-width:185px}
+.producerLab .small{padding:8px 12px}
+.producerLab .hero .wrap{display:block;padding:46px 0}
+.producerLab .hero{background:linear-gradient(#050505fc,#050505dc 43%,#05050512 82%,#0007),url(/producerlab/studio.webp) 80% bottom/auto 74% no-repeat}
+.producerLab .copy{width:100%}
+.producerLab .label{font-size:12px;gap:9px}
+.producerLab .badge{width:56%;max-width:280px;margin:46px auto 4px}
+.producerLab h1{font-size:13.4vw;margin:20px 0}
+.producerLab .price{font-size:14px;gap:6px}
+.producerLab .price span{font-size:13px;padding-left:10px;max-width:145px}
+.producerLab .price b{font-size:30px}
+.producerLab .cta{width:100%;font-size:clamp(13px,3.75vw,16px);gap:8px;padding:16px 3px}
+.producerLab .cta svg{width:22px}
+.producerLab small{text-align:center;font-size:12px}
+.producerLab .facts .wrap{display:grid;gap:22px}
+.producerLab .facts .wrap>div+div{border:0;padding:0}
+.producerLab .facts .wrap>div{gap:20px}
+.producerLab .split, .producerLab .grid{display:block}
+.producerLab .grid{margin-top:30px}
+.producerLab article{margin-top:24px}
+.producerLab section.wrap{padding:56px 0}
+.producerLab h2{font-size:10vw}
+.producerLab ol{margin-top:32px}
+.producerLab li{padding-left:46px}
+}
+.producerLab #planes{border-top:1px solid #333}
+.producerLab .plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4vw;margin:40px 0 24px}
+.producerLab .plans article{border:1px solid #393939;padding:clamp(18px,2vw,30px);background:#111;margin:0;border-radius:6px}
+.producerLab .plans h3{font-size:clamp(19px,2vw,28px)}
+.producerLab .plans p{margin:0 0 18px;border-bottom:1px solid #444;padding-bottom:16px}
+.producerLab .plans b{color:white;font-size:clamp(32px,3vw,44px);letter-spacing:-.05em}
+.producerLab .plans ul{margin:0;padding:0;list-style:none}
+.producerLab .plans li{padding:0 0 12px 24px;line-height:1.45}
+.producerLab .plans li:before{content:"";width:10px;height:5px;border:solid var(--y);border-width:0 0 2px 2px;transform:rotate(-45deg);top:6px}
+.producerLab .plans article:last-child{background:var(--y);border-color:var(--y)}
+.producerLab .plans article:last-child *{color:#090909;border-color:#09090960}
+.producerLab .plans article:last-child li:before{border-color:black}
+.producerLab #planes>p{max-width:850px;margin-bottom:0}
+.producerLab #planes>p b{color:white}
+@media(max-width:840px){.producerLab .plans{grid-template-columns:1fr;gap:18px}
+.producerLab .plans article{padding:24px}
+.producerLab .plans h3{font-size:24px}
+}
+
+
+.producerLab .logo img{max-width:none}
+.producerLab em{font-style:italic}
+.producerLab .price b,.producerLab strong,.producerLab b{font-weight:700}
