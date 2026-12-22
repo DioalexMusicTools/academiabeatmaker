@@ -1,0 +1,47 @@
+@font-face{font-family:anton;src:url(/anton.woff2);font-display:swap}
+@font-face{font-family:mont;src:url(/400Regular.woff);font-display:swap}
+@font-face{font-family:mont;src:url(/700Bold.woff);font-weight:700;font-display:swap}
+.mc{--y:#fbe600;background:#080808;color:white;font:16px/1.6 mont,Arial,sans-serif}
+.mc *{box-sizing:border-box;margin:0;padding:0}
+.mc .mw{width:88%;max-width:1260px;margin:auto}
+.mc .bar,.mc nav,.mc button,.mc .cta,.mc #contacto .mw{display:flex;align-items:center;justify-content:space-between}
+.mc header{border-bottom:1px solid #292929}
+.mc header .bar{height:86px}
+.mc .brand{width:195px}
+.mc nav{gap:38px}
+.mc a,.mc button{color:inherit;text-decoration:none;font:700 14px mont,sans-serif;cursor:pointer}
+.mc a:hover,.mc button:hover,.mc em{color:var(--y);font-style:normal}
+.mc button,.mc .cta{gap:12px;border:1px solid #555;border-radius:6px;padding:12px 19px}
+.mc svg{width:20px;height:20px}
+.mc .cover{position:relative;isolation:isolate;background:#050505;overflow:hidden;border-bottom:1px solid #292929}
+.mc .cover:before{content:'';position:absolute;inset:0 -10% 0 28%;background:linear-gradient(90deg,#050505 0%,#050505bc 12%,transparent 43%),url(vinilo.webp) center/cover;z-index:-1}
+.mc .cover .mw{padding:clamp(54px,5vw,90px) 0}
+.mc .label{display:flex;align-items:center;gap:12px;text-transform:uppercase;color:var(--y);font:bold 13px/1.4 mont,sans-serif;letter-spacing:2px}
+.mc .label:before{content:'';width:30px;height:3px;background:currentColor}
+.mc h1,.mc h2{font:400 clamp(60px,7.1vw,114px)/1.06 anton,Impact,sans-serif;text-transform:uppercase;margin:26px 0 20px}
+.mc h2{font-size:clamp(38px,4.3vw,76px);line-height:1.15;margin:18px 0}
+.mc p{font-size:clamp(16px,1.32vw,21px);max-width:53ch;color:#ddd}
+.mc .cover p{max-width:41ch}
+.mc .cta{background:var(--y);color:black;width:fit-content;border:0;padding:19px 25px;font-size:16px;white-space:nowrap}
+.mc .cta:hover{background:white;color:black}
+.mc .cover .cta{margin-top:30px}
+.mc .lesson,.mc .bio,.mc #contacto{padding:clamp(56px,6vw,100px) 0}
+.mc .lesson{max-width:1040px}
+.mc .lesson p{max-width:none}
+.mc iframe{width:100%;height:auto;aspect-ratio:16/9;border:none;background:#151515;margin:30px 0 12px;display:block}
+.mc .yt{color:var(--y)}
+.mc .bio{display:grid;grid-template-columns:38% 1fr;align-items:center;gap:7%;border-top:1px solid #333;max-width:1040px}
+.mc .bio img{width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 25%}
+.mc p+p{margin-top:16px}
+.mc #contacto{background:#161616}
+.mc #contacto .mw{gap:32px;max-width:1100px}
+.mc footer{height:94px}
+@media(max-width:900px){.mc nav{display:none}.mc .cover:before{right:-24%}.mc #contacto .mw{align-items:start;flex-direction:column}.mc .cover p{max-width:45vw}}
+@media(max-width:680px){
+.mc .brand{width:40vw;max-width:165px}.mc header .bar{height:70px}.mc button{font-size:12px;gap:7px;padding:9px 11px}.mc button svg{width:16px}
+.mc .cover:before{inset:0 0 auto;height:68vw;background:linear-gradient(0deg,#050505,transparent 60%),url(vinilo.webp) center/cover}
+.mc .cover .mw{padding:52vw 0 44px}.mc h1{font-size:13.6vw;margin:18px 0}.mc .cover p{max-width:none}.mc .label{font-size:11px;letter-spacing:1.4px}
+.mc .cta{font-size:15px;padding:18px;width:100%;justify-content:center}
+.mc .bio{grid-template-columns:1fr;gap:30px}.mc .bio img{aspect-ratio:1.2}
+.mc footer a{font-size:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
