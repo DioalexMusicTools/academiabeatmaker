@@ -25,9 +25,9 @@ export default function Masterclass(){
  </div>
  </section>
  <section id="clase" className="mw lesson">
- <div className="label">Urban Sound Conferences 2025</div>
+ <div className="label">The Urban Sound Conferences</div>
  <h2>Regalías, repartos <em>y publishing</em></h2>
- <p>Un extracto de la conferencia que realizamos junto a Arturia.</p>
+ <p>Esta clase forma parte de la conferencia que realizamos junto a Arturia.</p>
  <iframe width="560" height="315" src="https://www.youtube.com/embed/bTPvexklAuU?si=_ATTNp6IE869jp5R" title="Masterclass de negocio musical con Dioalex Beatz" frameBorder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen></iframe>
  <a className="yt" href="https://www.youtube.com/watch?v=bTPvexklAuU" target="_blank" rel="noopener">Ver en YouTube ↗</a>
  </section>
