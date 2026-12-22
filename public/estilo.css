@@ -15,3 +15,10 @@
 .catalog .consulta,.pronto{margin-top:14px;font-size:14px;line-height:1.4;font-weight:700}
 .catalog .consulta{padding:13px 10px}
 .pronto{color:var(--y);letter-spacing:.08em;padding:13px 0}
+
+.bio{padding-block:clamp(38px,4.2vw,74px)}.bio strong{color:white}.bio p{margin:16px 0}.bio .cierre{font-weight:bold;font-size:1.16em;line-height:1.45;color:white;border-left:4px solid var(--y);padding-left:18px;margin:24px 0 12px}
+.bio picture{display:block;position:relative;overflow:hidden;border-radius:6px}
+.bio picture img{object-fit:cover;object-position:54% 40%;max-height:none}
+@media(min-width:761px){.bio{grid-template-columns:1.21fr 1fr;gap:5%;align-items:stretch}.bio picture img{position:absolute;inset:0;width:100%;height:100%}.bio .tag{line-height:1.1}}
+@media(max-width:760px){.bio picture{grid-row:1}.bio picture img{width:100%;height:auto;max-height:480px}}
+

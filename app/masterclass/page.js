@@ -32,7 +32,7 @@ export default function Masterclass(){
  <a className="yt" href="https://www.youtube.com/watch?v=bTPvexklAuU" target="_blank" rel="noopener">Ver en YouTube ↗</a>
  </section>
  <section id="instructor" className="mw bio">
- <img src="/dioalex.webp" alt="Dioalex Beatz" loading="lazy"/>
+ <picture className="studio-photo"><img src="/dioalex-estudio.webp" alt="Dioalex Beatz con audífonos trabajando en su estudio" loading="lazy" /></picture>
  <div><div className="label">Tu instructor</div><h2>Dioalex <em>Beatz</em></h2>
  <p>Dioalex Sánchez, conocido como Dioalex Beatz, es productor musical, beatmaker y fundador de Academia Beatmaker en República Dominicana.</p>
  <p>En el estudio trabaja con artistas desde la creación del beat hasta la mezcla final. En esta clase aborda una conversación que conviene tener antes de lanzar una canción. ¿Quién aportó qué y cómo se reparten los ingresos?</p></div>

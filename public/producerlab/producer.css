@@ -111,3 +111,10 @@
 .producerLab .logo img{max-width:none}
 .producerLab em{font-style:italic}
 .producerLab .price b,.producerLab strong,.producerLab b{font-weight:700}
+
+.producerLab .studio-profile .studio-photo{display:block;position:relative;align-self:stretch;overflow:hidden}
+.producerLab .studio-profile .studio-photo img{display:block;width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:54% 40%;aspect-ratio:auto}
+.producerLab .studio-profile p:last-child{margin-bottom:0}
+@media(max-width:760px){.producerLab .studio-profile .studio-photo{aspect-ratio:1.12}}
+
+.producerLab #preguntas{border-top:1px solid #333}@media(max-width:760px){.producerLab .studio-profile .studio-photo{margin-bottom:32px}}

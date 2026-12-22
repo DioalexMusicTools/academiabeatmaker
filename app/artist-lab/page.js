@@ -438,11 +438,7 @@ export default function ArtistLabPage() {
 
         <section className="bg-[#171717]">
           <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 py-24 lg:grid-cols-2 lg:px-8 lg:py-32">
-            <img
-              src="/artist-lab/dioalex-portrait-wide.jpg"
-              alt="Dioalex Beatz, productor musical y fundador de Artist Lab"
-              className="aspect-[4/3] w-full object-cover grayscale-[35%]"
-            />
+            <picture className="relative block self-stretch overflow-hidden aspect-[4/3] lg:aspect-auto"><img src="/dioalex-estudio.webp" alt="Dioalex Beatz en su estudio" loading="lazy" className="absolute inset-0 h-full w-full object-cover object-[54%_40%]" /></picture>
             <div>
               <p className="text-xs font-black uppercase tracking-[0.2em] text-[#FFD200]">
                 08 / Respaldado por Dioalex Beatz

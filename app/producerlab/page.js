@@ -57,6 +57,13 @@ export default function ProducerLab() {
       <div className="join"><section id="unirte" className="wrap split"><div><h2>Cómo <em>unirte.</em></h2><p>Tú confiaste en nosotros primero. Ahora queremos que seas parte de lo que viene.</p><p>Esta invitación privada es exclusiva para estudiantes, exestudiantes, participantes de master classes y suscriptores de la Newsletter.</p></div>
       <div><ol><li><h3>Abre la invitación</h3>Pulsa el botón de inscripción anticipada para ir a WhatsApp.</li><li><h3>Únete al grupo</h3>Confirma que quieres entrar al grupo y revisa las indicaciones de Academia Beatmaker. Entrar al grupo es gratis y no reserva un cupo.</li><li><h3>Completa tu inscripción</h3>Sigue las instrucciones del equipo para activar tu suscripción de US$5 mensuales como Founding Member.</li></ol>
       <a className="cta" href="https://chat.whatsapp.com/HcL77DXJ9Q7JTnlbnBAGib" rel="noopener noreferrer" target="_blank"><svg><use href="#wa"/></svg>Solicitar inscripción anticipada</a></div></section></div>
+      <section className="wrap split studio-profile" id="instructor">
+      <picture className="studio-photo"><img src="/dioalex-estudio.webp" alt="Dioalex Beatz con audífonos trabajando en su estudio" loading="lazy" /></picture>
+      <div><div className="label">Tu instructor</div><h2>Dioalex <em>Beatz</em></h2>
+      <p>Soy productor musical, beatmaker, artista y educador dominicano, fundador de Academia Beatmaker y del sello discográfico Manos Ungidas Music.</p>
+      <p>Con más de 15 años en esto, he acompañado a más de 500 estudiantes en su proceso de aprendizaje.</p>
+      <p>Quiero enseñarte a producir música, pero también a pensar como un empresario de la música.</p></div>
+      </section>
       <section id="preguntas" className="wrap split"><h2>Preguntas<br /><em>frecuentes.</em></h2><div>
       <details open><summary>¿Cuánto tiempo conservo el precio de US$5?</summary><p>Mientras mantengas activa tu suscripción, pagas US$5 al mes por todos los beneficios de Producer Lab Plus. El precio regular de Plus es de US$25 mensuales.</p></details>
       <details><summary>¿Qué pasa si cancelo y quiero volver?</summary><p>Al cancelar pierdes la tarifa fundadora. Para regresar deberás elegir un plan regular, Lite por US$10 al mes o Plus por US$25 al mes.</p></details>

@@ -45,3 +45,8 @@
 .mc .bio{grid-template-columns:1fr;gap:30px}.mc .bio img{aspect-ratio:1.2}
 .mc footer a{font-size:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.mc .bio .studio-photo{display:block;position:relative;align-self:stretch;overflow:hidden}
+.mc .bio .studio-photo img{display:block;width:100%;height:100%;position:absolute;inset:0;object-fit:cover;object-position:54% 40%;aspect-ratio:auto}
+.mc .bio p:last-child{margin-bottom:0}
+@media(max-width:680px){.mc .bio .studio-photo{aspect-ratio:1.12}}
